@@ -1,0 +1,23 @@
+info:
+  name: reg
+  type: http
+  seq: 1
+
+http:
+  method: POST
+  url: "{{base_url}}/auth/register"
+  body:
+    type: json
+    data: |2-
+        {
+          "username": "ll",
+          "email": "ll@mail.ru",
+          "password": "123"
+        }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

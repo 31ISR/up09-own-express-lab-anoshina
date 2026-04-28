@@ -1,0 +1,23 @@
+info:
+  name: new articles
+  type: http
+  seq: 5
+
+http:
+  method: POST
+  url: "{{base_url}}/articles"
+  body:
+    type: json
+    data: |2-
+        {
+          "title": "Еще статейка",
+          "description": "ураураура",
+          "imageUrl": "https:/допустимкартинка.jpg"
+        }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
