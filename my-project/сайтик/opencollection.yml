@@ -1,0 +1,29 @@
+opencollection: 1.0.0
+
+info:
+  name: сайтик
+config:
+  proxy:
+    inherit: true
+    config:
+      protocol: http
+      hostname: ""
+      port: ""
+      auth:
+        username: ""
+        password: ""
+      bypassProxy: ""
+
+request:
+  headers:
+    - name: Authorization
+      value: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwidXNlcm5hbWUiOiJhZG1pbiIsImVtYWlsIjoiYWRtaW5AbWFpbC5ydSIsInJvbGUiOiJhZG1pbiIsImNyZWF0ZWRBdCI6IjIwMjYtMDQtMjcgMTg6MDg6MzkiLCJpYXQiOjE3NzczMTQ1ODcsImV4cCI6MTc3NzQwMDk4N30.PJB7sparEHDw2DRrwZ7Y7hh2QPDFW-hBo1-5O_OlWpQ
+  variables:
+    - name: base_url
+      value: https://obscure-trout-x5p667475g9v36xg6-3000.app.github.dev
+bundled: false
+extensions:
+  bruno:
+    ignore:
+      - node_modules
+      - .git

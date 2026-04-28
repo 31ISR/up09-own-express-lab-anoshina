@@ -1,0 +1,22 @@
+info:
+  name: del tags
+  type: http
+  seq: 10
+
+http:
+  method: DELETE
+  url: "{{base_url}}/tags/:id"
+  params:
+    - name: id
+      value: "6"
+      type: path
+  body:
+    type: json
+    data: ""
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
